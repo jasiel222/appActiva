@@ -1,0 +1,12 @@
+ACTIVA | versión con Sorpréndeme
+
+Abre index.html en un navegador o publica index.html, app.js, styles.css y la carpeta images/ juntos en GitHub Pages. En Android, usa Acode con vista previa local si el administrador de archivos no permite cargar los recursos.
+
+CAMBIOS
+- Inicio sin botones que duplican la navegación inferior.
+- Resumen semanal o botón Retomar rutina cuando existe una sesión en curso.
+- Sorpréndeme: una pregunta sobre cómo te sientes, selección aleatoria entre actividades cortas sin equipo para casa y animación de búsqueda.
+- Configurar rutina conserva la personalización completa por tiempo, lugar, equipamiento, objetivo e intensidad.
+- La selección sorpresa no altera las preferencias guardadas ni se confunde con las recomendaciones personalizadas.
+
+Las cuentas y el progreso se guardan en el navegador; este proyecto no tiene un servidor de autenticación. No uses contraseñas personales.
